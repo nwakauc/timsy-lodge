@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FBF7F1;
+  --surface: #FFFFFF;
+  --surface-soft: #F7EEE4;
+  --foreground: #2C2620;
+  --muted: #7A7166;
+  --brand: #C68A3E;
+  --brand-dark: #A66F2C;
+  --brand-soft: #F4E2C8;
+  --blush: #F7DCCB;
+  --blush-soft: #FBEDE3;
+  --border: #EAE0D2;
+  --radius-card: 1.5rem;
+  --radius-pill: 999px;
+  --shadow-soft: 0 20px 45px -20px rgba(70, 52, 22, 0.25);
+  --shadow-card: 0 12px 30px -18px rgba(70, 52, 22, 0.22);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-soft: var(--surface-soft);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-soft: var(--brand-soft);
+  --color-blush: var(--blush);
+  --color-blush-soft: var(--blush-soft);
+  --color-border: var(--border);
+  --radius-card: var(--radius-card);
+  --radius-pill: var(--radius-pill);
+  --shadow-soft: var(--shadow-soft);
+  --shadow-card: var(--shadow-card);
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-display);
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+}
+
+.home-header {
+  background: color-mix(in srgb, var(--background) 76%, transparent);
+  backdrop-filter: blur(14px);
+}
+
+.home-header__actions { flex-direction: column; align-items: stretch; gap: .45rem; }
+.home-header__actions > a { min-width: 9.1rem; justify-content: space-between; background: color-mix(in srgb, white 86%, transparent); }
+
+.home-hero { min-height: 565px; padding: 4rem 0 5.5rem; isolation: isolate; }
+.home-hero__container { min-height: 435px; }
+.home-hero__copy { width: min(31%, 18rem); padding-top: 6.8rem; }
+.home-hero__copy h1 { font-size: clamp(3.75rem, 7.4vw, 5.7rem); }
+.home-hero__image { position: absolute; z-index: 1; right: 1.9rem; bottom: 0; width: 65%; height: 405px; }
+.home-hero__image-frame { width: 100%; height: 100%; border-radius: 7rem 2.75rem 6rem 2.75rem; }
+.home-hero__image-frame::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(251,247,241,.22), transparent 40%), linear-gradient(0deg, rgba(44,38,32,.15), transparent 42%); }
+.home-hero__halo { position: absolute; z-index: -1; border-radius: 999px; filter: blur(20px); background: #f6e8dd; }
+.home-hero__halo--one { top: -14rem; right: -9rem; width: 41rem; height: 31rem; }
+.home-hero__halo--two { bottom: -17rem; left: -11rem; width: 35rem; height: 30rem; opacity: .75; }
+.home-hero__peach { position: absolute; z-index: 3; width: 3.5rem; height: 3.5rem; border-radius: 45% 55% 50% 50%; background: radial-gradient(circle at 35% 30%, #ffe6dd, #eeb99f 70%); box-shadow: 0 16px 25px rgba(121,72,45,.22); }
+.home-hero__peach--one { right: 1.5rem; top: 7rem; }
+.home-hero__peach--two { left: 37%; bottom: -1rem; width: 2.7rem; height: 2.7rem; }
+
+@media (max-width: 1023px) {
+  .home-hero { padding-top: 1rem; }
+  .home-hero__copy { width: 45%; }
+  .home-hero__image { right: 1rem; width: 56%; }
+}
+
+@media (max-width: 639px) {
+  .home-header__inner { height: 4.7rem; }
+  .home-hero { min-height: auto; padding: 1.5rem 0 3.5rem; }
+  .home-hero__container { display: flex; flex-direction: column; min-height: 0; gap: 2rem; }
+  .home-hero__copy { width: 100%; padding-top: 2rem; }
+  .home-hero__image { position: relative; right: auto; height: auto; width: 100%; aspect-ratio: 4 / 3; }
+  .home-hero__image-frame { border-radius: 3rem 1.5rem 3rem 1.5rem; }
+  .home-hero__peach--one { display: none; }
+}
+
+.font-display {
+  font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  font-weight: 600;
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-dark);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
