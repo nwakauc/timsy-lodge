@@ -24,7 +24,7 @@ export const property = {
     phone: "+27 73 388 7775",
     email: "timcyglobalhq@gmail.com",
     // WhatsApp number in international format, no spaces/symbols, read from env with this as fallback.
-    whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "27733887775",
+    whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "27840573643",
   },
   social: {
     instagram: process.env.NEXT_PUBLIC_INSTAGRAM_URL ?? "",

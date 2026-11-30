@@ -17,8 +17,12 @@ export function HeroDecoration() {
           fillOpacity="0.55"
         />
       </svg>
-      <div className="absolute left-[31%] top-3 h-16 w-24 rotate-[-8deg] sm:h-20 sm:w-32">
-        <Image src="/images/decorative/dove.png" alt="" fill sizes="128px" className="object-contain" />
+      <div className="hero-dove">
+        <div className="hero-dove__bob">
+          <div className="hero-dove__flap relative h-16 w-24 sm:h-20 sm:w-32">
+            <Image src="/images/decorative/dove.png" alt="" fill sizes="128px" className="object-contain" />
+          </div>
+        </div>
       </div>
     </div>
   );
