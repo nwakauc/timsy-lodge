@@ -21,7 +21,7 @@ export const property = {
     addressLine: "Parklands, Cape Town, South Africa",
   },
   contact: {
-    phone: "+27 73 388 7775",
+    phone: "+27 84 286 5611",
     email: "timcyglobalhq@gmail.com",
     // WhatsApp number in international format, no spaces/symbols, read from env with this as fallback.
     whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "27840573643",
