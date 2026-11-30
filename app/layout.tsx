@@ -28,7 +28,8 @@ export const metadata: Metadata = {
     "Timcy Lodge offers warm, boutique accommodation in Parklands, Cape Town — private rooms and whole-house stays for short breaks, family holidays and small events.",
   openGraph: {
     title: `${property.name} | Accommodation in Parklands, Cape Town`,
-    description: property.tagline,
+    description: property.positioning,
+    url: property.siteUrl,
     siteName: property.name,
     locale: "en_ZA",
     type: "website",
@@ -36,7 +37,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: `${property.name} | Accommodation in Parklands, Cape Town`,
-    description: property.tagline,
+    description: property.positioning,
   },
 };
 

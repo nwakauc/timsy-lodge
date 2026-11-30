@@ -99,7 +99,7 @@ export const rooms: Room[] = [
     guests: 6,
     bedrooms: 3,
     bedConfiguration: "3 Queen Beds across 3 bedrooms",
-    priceFromZAR: 2500,
+    priceFromZAR: 3500,
     isEntireHouse: true,
     featured: true,
     images: [

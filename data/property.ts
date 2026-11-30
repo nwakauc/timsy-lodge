@@ -38,7 +38,7 @@ export const property = {
   checkIn: "14:00",
   checkOut: "10:00",
   currency: "ZAR",
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.timcylodge.co.za",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://timcylodge.com",
 } as const;
 
 export const navLinks = [
